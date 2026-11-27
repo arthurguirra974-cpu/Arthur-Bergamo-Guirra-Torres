@@ -1,0 +1,39 @@
+Recuperação parcial do Maxify
+
+Origem: C:/Program Files/Maxify/maxify.exe
+SHA-256: b9542719cef86799a8e2af1c033fe4da4d85be3cfe9d54d9fd2954dd081d021b
+
+Foram extraídos 57 recursos de assets (JavaScript compilado, CSS e imagens), além dos recursos listados abaixo. O executável instalado não foi modificado.
+
+[
+  {
+    "path": "/resources/maxifylogo.png",
+    "length": 119903
+  },
+  {
+    "path": "/assets/minecraft-Dw09LOUS.png",
+    "length": 527241
+  },
+  {
+    "path": "/index.html",
+    "length": 399
+  },
+  {
+    "path": "/resources/maxifyborda.png",
+    "length": 92925
+  },
+  {
+    "path": "/resources/maxify2.ico",
+    "length": 45032
+  },
+  {
+    "path": "/assets/fortnite-CTqiTGUp.jpg",
+    "length": 1596372
+  },
+  {
+    "path": "/assets/valorant-BrkivBSW.jpg",
+    "length": 171826
+  }
+]
+
+Limitações: os arquivos recuperados são recursos de produção, não o projeto-fonte original. Não foram recuperados os fontes Rust, configuração de compilação ou comandos nativos. O acesso atual usa Discord OAuth2, com verificação de participação no servidor. Não foi verificada equivalência visual ou funcionamento dos tweaks.

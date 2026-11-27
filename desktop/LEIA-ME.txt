@@ -1,0 +1,23 @@
+========================================================================
+SAPEKAS OPTIMIZER — DESKTOP WINDOWS NATIVO (WebView2 + Mira Fixa)
+========================================================================
+
+1. COMO GERAR O ARQUIVO UNICO SapekasOptimizer.exe NO WINDOWS:
+   - Dê dois cliques em: Build-SapekasOptimizer.bat
+   - Não precisa instalar Visual Studio nem .NET SDK (usa o compilador nativo do Windows).
+   - Em segundos, será gerado o arquivo único pronto para enviar aos seus clientes:
+       release\SapekasOptimizer.exe
+
+2. O QUE ESTA INCLUIDO NESTE PROJETO:
+   - src\Program.cs              -> Inicialização única (Mutex), servidor estático local e ciclo limpo
+   - src\MainWindow.cs           -> Janela própria WebView2 com ícone, título escuro e sem Chrome/Edge
+   - src\CrosshairOverlayForm.cs -> Mira Fixa nativa TopMost, UpdateLayeredWindow transparente e click-through
+   - src\LocalPanelServer.cs     -> Fallback HTTP local (127.0.0.1) para os arquivos de dist\ e IPC
+   - SapekasOptimizer.csproj     -> Projeto .NET Framework 4.8 (opcional para Visual Studio / MSBuild)
+   - app.manifest & sapekas-icon.ico -> DPI PerMonitorV2 + ícone oficial do mascote Sapekas
+
+3. MIRA FIXA INTEGRADA:
+   - Fica exatamente no centro da tela do Windows (independente do mouse ou câmera).
+   - Sem fundo preto ou quadrado (transparência per-pixel UpdateLayeredWindow).
+   - Permanece visível por cima de jogos em Janela sem Bordas (Borderless) mesmo minimizando o painel.
+   - Atalho global padrão: F8 (alterável pelo painel) e fecha completamente ao desativar ou sair do app.

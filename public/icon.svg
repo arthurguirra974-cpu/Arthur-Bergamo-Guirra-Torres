@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="spkBg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#3B1578" />
+      <stop offset="100%" stop-color="#0D051A" />
+    </radialGradient>
+    <linearGradient id="spkStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#spkBg)" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#spkStroke)" stroke-width="2" stroke-opacity="0.7" />
+  <!-- Stylized shadow-crest silhouette + glowing eyes & grin -->
+  <path d="M16 20L24 26L28 22L32 25L36 22L40 26L48 20L45 34C45 43 39 48 32 48C25 48 19 43 19 34L16 20Z" fill="#090412" stroke="#9333EA" stroke-width="2" stroke-linejoin="round" />
+  <path d="M22 30L29 33L24 34.5Z" fill="#F42B92" />
+  <path d="M42 30L35 33L40 34.5Z" fill="#F42B92" />
+  <path d="M22 38C25.5 41.5 38.5 41.5 42 38C40.5 44 23.5 44 22 38Z" fill="#FFFFFF" />
+</svg>

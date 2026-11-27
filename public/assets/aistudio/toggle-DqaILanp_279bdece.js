@@ -1,0 +1,1 @@
+import{l as e}from"./index-XANPtlrG.js";function s({checked:r,onChange:t,disabled:a}){return e.jsxs("label",{className:"lamion-toggle",children:[e.jsx("input",{type:"checkbox",role:"switch",className:"lamion-toggle-input",checked:r,onChange:t,disabled:a,'aria-label':r?'Ativado':'Desativado'}),e.jsx("span",{className:"lamion-toggle-track","aria-hidden":true})]})}export{s as T};

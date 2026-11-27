@@ -1,0 +1,1 @@
+export function jobProgress(job){if(!job)return 0;if(job.state==='success')return 100;const total=Number(job.total)||0,completed=Number(job.completed)||0;if(total<=0)return 0;const progress=Math.max(0,Math.min(100,Math.round(completed/total*100)));return ['preparing','running'].includes(job.state)?Math.min(99,progress):progress;}

@@ -1,0 +1,1 @@
+import {createUtilityServer} from './server.mjs';const port=8790;createUtilityServer().listen(port,'127.0.0.1',()=>console.log('Validação do login: http://127.0.0.1:'+port));

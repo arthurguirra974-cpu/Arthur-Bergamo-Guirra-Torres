@@ -1,0 +1,28 @@
+/* Lâmion monochrome theme */
+:root,body,body.dark{--color-maxify-bg:#080808;--color-maxify-card:#141414;--color-maxify-border:#303030;--color-maxify-border-secondary:#3a3a3a;--color-maxify-text:#fafafa;--color-maxify-text-primary:#fafafa;--color-maxify-text-dark:#e5e5e5;--color-maxify-text-darker:#c9c9c9;--color-maxify-text-secondary:#a3a3a3;--color-maxify-text-muted:#737373;--color-maxify-primary:#ededed;--color-maxify-secondary:#c9c9c9;--color-maxify-accent:#242424;--frame-action:#ededed;--frame-on-action:#101010;--frame-emphasis:#e5e5e5;--frame-logo-filter:brightness(0) invert(1);color-scheme:dark;}
+body.light,body[data-theme="light"]{--color-maxify-bg:#ffffff;--color-maxify-card:#f7f7f7;--color-maxify-border:#d9d9d9;--color-maxify-border-secondary:#c4c4c4;--color-maxify-text:#111111;--color-maxify-text-primary:#111111;--color-maxify-text-dark:#262626;--color-maxify-text-darker:#404040;--color-maxify-text-secondary:#595959;--color-maxify-text-muted:#737373;--color-maxify-primary:#111111;--color-maxify-secondary:#404040;--color-maxify-accent:#eaeaea;--frame-action:#111111;--frame-on-action:#ffffff;--frame-emphasis:#262626;--frame-logo-filter:brightness(0);color-scheme:light;}
+html,body{background:var(--color-maxify-bg)!important;color:var(--color-maxify-text)!important;}#root{filter:none;}
+/* Keep app chrome monochrome while allowing selective-color dashboard art. */
+#root>div>:not(:has(main)):not(:has(.lamion-input-page)):not(:has(.art-memory)):not(.lamion-help-overlay){filter:grayscale(1);}
+main:not(:has(.lamion-hero)):not(:has(.lamion-page-hero)):not(:has(.art-memory)):not(:has(.lamion-input-page)){filter:grayscale(1);}
+.lamion-input-page>:not(.input-hero){filter:grayscale(1);}
+.input-hero>*{filter:grayscale(1);}
+main:has(.lamion-page-hero) .lamion-page-hero~*{filter:grayscale(1);}
+.lamion-page-hero>:not(.lamion-art-layer){filter:grayscale(1);}
+main:has(.lamion-hero) section:not(.lamion-hero):not(.lamion-promos){filter:grayscale(1);}
+body .bg-maxify-bg,body.light .bg-maxify-bg{background:var(--color-maxify-bg)!important;}
+body .bg-maxify-card,body.light .bg-maxify-card{background-color:var(--color-maxify-card)!important;}
+body .border-maxify-border,body.light .border-maxify-border{border-color:var(--color-maxify-border)!important;}
+body [class*="text-blue-"],body [class*="text-cyan-"],body [class*="text-sky-"],body [class*="text-emerald-"],body [class*="text-green-"]{color:var(--frame-emphasis)!important;}
+body button[class~="!bg-blue-500"],body button[class~="bg-blue-500"]{background:var(--frame-action)!important;color:var(--frame-on-action)!important;}
+body button[class~="!bg-blue-500"] *,body button[class~="bg-blue-500"] *{color:var(--frame-on-action)!important;}
+body.light input,body.light textarea,body.light select{background:#fff!important;color:#111!important;border-color:#ccc!important;}
+body .Toastify__toast{background:var(--color-maxify-card)!important;color:var(--color-maxify-text)!important;border-color:var(--color-maxify-border)!important;}
+img[src*="frame-logo.png"]{filter:var(--frame-logo-filter)!important;object-fit:contain;}
+body [class*="shadow-blue-"]{--tw-shadow-color:#77777733;}
+body.light [class*="text-blue-"],body.light [class*="text-cyan-"],body.light [class*="text-sky-"]{color:#262626!important;}
+
+@layer utilities {body button[class~="!bg-blue-500"],body button[class~="bg-blue-500"]{background:var(--frame-action)!important;color:var(--frame-on-action)!important;}body button[class~="!bg-blue-500"] *,body button[class~="bg-blue-500"] *{color:var(--frame-on-action)!important;}}
+body.light .bg-clip-text{background-image:linear-gradient(90deg,#111,#555)!important;}
+
+@media(max-width:1023px){section[class~="lg:grid-cols-[0.92fr_1.08fr]"]{grid-template-columns:.85fr 1.15fr!important;margin-top:0!important;height:calc(100vh - 90px)!important;}section[class~="lg:grid-cols-[0.92fr_1.08fr]"]>div{padding:16px!important;}section[class~="lg:grid-cols-[0.92fr_1.08fr]"] h1{font-size:32px!important;}section[class~="lg:grid-cols-[0.92fr_1.08fr]"]>div:first-child>div:first-of-type p{line-height:1.6;}section[class~="lg:grid-cols-[0.92fr_1.08fr]"] [class~="p-4"]{padding:10px!important;}section[class~="lg:grid-cols-[0.92fr_1.08fr]"] [class~="p-5"]{padding:14px!important;}section[class~="lg:grid-cols-[0.92fr_1.08fr]"] [class~="text-[10px]"]{letter-spacing:.06em!important;}}

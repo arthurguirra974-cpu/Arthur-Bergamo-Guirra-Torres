@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: sapekas-optimizer-backend
+    runtime: node
+    plan: starter
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: NODE_ENV=production node server.ts
+    healthCheckPath: /api/health
+    disk:
+      name: sapekas-sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SAPEKAS_DATA_DIR
+        value: /var/data
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: SAPEKAS_KEY_SECRET
+        generateValue: true
+      - key: SAPEKAS_ADMIN_KEY
+        sync: false

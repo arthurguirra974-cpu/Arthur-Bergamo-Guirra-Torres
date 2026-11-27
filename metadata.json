@@ -1,0 +1,6 @@
+{
+  "name": "Kinetik — Painel de Otimização Executável",
+  "description": "Bancada de calibração e otimização de sistema Windows que diagnostica o hardware, simula ajustes em tempo real e compila scripts executáveis reversíveis (.bat, .ps1 e .reg).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

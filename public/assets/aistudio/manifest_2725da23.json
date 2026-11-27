@@ -1,0 +1,47 @@
+[
+  {
+    "file": "Basic.cmd",
+    "sha256": "03e8e7902c1aadf04911648c7a8a6f424026312e968522d6d9445e3a872aaaa3",
+    "bytes": 2777
+  },
+  {
+    "file": "Medium.cmd",
+    "sha256": "9b98e9a000db8b7dd2224eca3b5f5aac95040deea3d304e38d58791b29cf8571",
+    "bytes": 3539
+  },
+  {
+    "file": "Ultimate.cmd",
+    "sha256": "2602ccadab51aa3ec4b7c7f5bffada6e721df0a44ca87e17b65fa7cccbf05854",
+    "bytes": 93469
+  },
+  {
+    "file": "4GB Ram.reg",
+    "sha256": "df1da5f5392d40ab2b7a3435d8b4b79ba9a0934d268864c56bd92e89a7fedb70",
+    "bytes": 174
+  },
+  {
+    "file": "6GB Ram.reg",
+    "sha256": "9fdb28eb0c55b81e59fab240d0ef220e0bcbdd1e2cdd07e924823a4a21c11757",
+    "bytes": 175
+  },
+  {
+    "file": "8GB Ram.reg",
+    "sha256": "569bce4f5165701994929e109d8bd791ded61d6fbbd257eecfa90d6eb409076d",
+    "bytes": 173
+  },
+  {
+    "file": "12GB Ram.reg",
+    "sha256": "56c6a5aed57f1a8bd904d0f798ee219804cc1a653472f0a5e68e44af3c15fa8b",
+    "bytes": 175
+  },
+  {
+    "file": "16GB Ram.reg",
+    "sha256": "149ebf0742ca07019a804393b0e20fab8b623849fdad63acce8be2b1d016354d",
+    "bytes": 174
+  },
+  {
+    "file": "32GB Ram.reg",
+    "sha256": "5da427cbc48f441f1749c511bb68eb7b9c1cd41cb6f8f1f5e460b6d4ed70f60b",
+    "bytes": 178
+  }
+]

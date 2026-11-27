@@ -1,0 +1,352 @@
+{
+  "maxify-local://cleanup_17acc02ce4d7b1f5": {
+    "id": "all",
+    "label": "Todos",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_e56fcedfc30b94e4": {
+    "id": "user-temp-deep",
+    "label": "Temp Avançado do Usuário",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_3707c9c7e858038b": {
+    "id": "windows-temp-old",
+    "label": "Temporários Antigos do Windows",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_6abc06c455eb96fe": {
+    "id": "prefetch",
+    "label": "Arquivos Prefetch",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_5282ad7064a2a51c": {
+    "id": "recyclebin",
+    "label": "Lixeira",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_d19a3a83692eafa1": {
+    "id": "windows-update",
+    "label": "Cache Windows Update",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_89b121d24b52dbff": {
+    "id": "delivery-optimization",
+    "label": "Cache de Otimização de Entrega",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_30c2437f6ee4b6c3": {
+    "id": "thumbnails",
+    "label": "Cache de Miniaturas",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_1a92163a6ac0db03": {
+    "id": "logs",
+    "label": "Arquivos de Log",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_e4b05526e480ae1f": {
+    "id": "windows-error-reporting",
+    "label": "Relatórios de Erro do Windows",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_bfb2fb326dc9f5e3": {
+    "id": "recent-files",
+    "label": "Arquivos Recentes",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_130fba9f46905b7d": {
+    "id": "explorer-history",
+    "label": "Histórico do Explorador",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_1f11ec6591048ce0": {
+    "id": "dns-cache",
+    "label": "Cache DNS",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_e191bf178b77a7a6": {
+    "id": "browser-cache",
+    "label": "Cache de Navegadores",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_611e0c17057d258e": {
+    "id": "browser-gpu-cache",
+    "label": "Cache GPU dos Navegadores",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_13dc67c9fe94b2fb": {
+    "id": "directx-shader-cache",
+    "label": "Cache Shader DirectX",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_495d2c8fbcf58ee4": {
+    "id": "nvidia-cache",
+    "label": "Cache NVIDIA",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_baf3ea19891d57ed": {
+    "id": "amd-cache",
+    "label": "Cache AMD",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_ce64399f726598a4": {
+    "id": "intel-gpu-cache",
+    "label": "Cache Intel Graphics",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_d47cfae2b8e36236": {
+    "id": "defender",
+    "label": "Cache do Defender",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_11b254d92430ecda": {
+    "id": "windows-store-cache",
+    "label": "Cache Microsoft Store",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_aa17296d8fc971bb": {
+    "id": "discord-cache",
+    "label": "Cache do Discord",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_fffd9c8a29cbcc22": {
+    "id": "spotify-cache",
+    "label": "Cache do Spotify",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_f95fdd9bd4310b6e": {
+    "id": "vscode-cache",
+    "label": "Cache do VS Code",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_b774b910f77a978b": {
+    "id": "steam-cache",
+    "label": "Cache da Steam",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_6831bb5d91b01c3e": {
+    "id": "epic-cache",
+    "label": "Cache da Epic Games",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_d26ef9843c993188": {
+    "id": "riot-cache",
+    "label": "Cache Riot Games",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_6aa20ae2e08003c7": {
+    "id": "fivem-cache",
+    "label": "Cache do FiveM",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_362d77ea8d30e97c": {
+    "id": "roblox-cache",
+    "label": "Cache do Roblox",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_43eef3a55869e6f0": {
+    "id": "minecraft-logs",
+    "label": "Logs do Minecraft",
+    "kind": "clean"
+  },
+  "maxify-local://cleanup_592178f1dca3ccf6": {
+    "id": "rockstar-cache",
+    "label": "Cache Rockstar Launcher",
+    "kind": "clean"
+  },
+  "maxify-premium://mx_9686e52f75c282512fa9": {
+    "id": "hipervisor",
+    "label": "Desativar Hypervisor",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_c9f1a295c6d5f6dbee3a": {
+    "id": "dynamicTick",
+    "label": "Desativar Dynamic Tick",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_d2ff10362b73c352c35d": {
+    "id": "coreParking",
+    "label": "Desativar Core Parking",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_0832a6f513df85b3bf7f": {
+    "id": "powerThrottling",
+    "label": "Desativar Power Throttling",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_b8656a7ca4ee8935e2d8": {
+    "id": "aspm",
+    "label": "Desativar ASPM",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_500a58739d899126605b": {
+    "id": "economiaUsb",
+    "label": "Desativar economia de dispositivos",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_101b6d77eb906d2af10b": {
+    "id": "hibernacao",
+    "label": "Desativar Hibernação / Fast Startup",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_7fe3c693e5dffac156a6": {
+    "id": "hybridSleep",
+    "label": "Desativar Hybrid Sleep",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_9ecca3936aed0e63d5da": {
+    "id": "sleepTimeout",
+    "label": "Desativar Standby",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_4913188a1d10e2e9887f": {
+    "id": "modernStandby",
+    "label": "Desativar Modern Standby",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_28acf4cb58aeed5f2101": {
+    "id": "indexacao",
+    "label": "Desativar Indexação",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_7dfbf445169ab76f9017": {
+    "id": "windowsUpdate",
+    "label": "Desativar Windows Update",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_22c01c80054781948794": {
+    "id": "bluetooth",
+    "label": "Desativar Bluetooth",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_5aadd2f60840dbcfc6ba": {
+    "id": "telemetria",
+    "label": "Desativar Telemetria",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_4fc7b84928ed607cbfbc": {
+    "id": "diagtrack",
+    "label": "Desativar DiagTrack",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_a15cffe0de6a0913dbec": {
+    "id": "uac",
+    "label": "Desativar UAC",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_d1730796d36a9372628b": {
+    "id": "notificacoes",
+    "label": "Desativar Notificações",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_20b51f1fb1925ee4b90e": {
+    "id": "fso",
+    "label": "Desativar Fullscreen Optimizations",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_5b7ad4e2074ad7544c45": {
+    "id": "gpuScheduling",
+    "label": "Desativar GPU Scheduling",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_9c0292379c04b3f3c48d": {
+    "id": "transparenciaTaskbar",
+    "label": "Desativar transparência",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_c993f97b96c40565f3e2": {
+    "id": "roundedCorners",
+    "label": "Desativar cantos arredondados",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_3e2da181d3298f649a1e": {
+    "id": "manutencao",
+    "label": "Desativar manutenção automática",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_c42071ccdfd789f7c078": {
+    "id": "tarefasExperiencia",
+    "label": "Desativar tarefas de experiência",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_e46bd6d58560b50cbb4b": {
+    "id": "xbox",
+    "label": "Desativar serviços Xbox",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_006a4ca5f7ba910fdaaf": {
+    "id": "sysmain",
+    "label": "Desativar SysMain",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_60e1198a2fe24da33aa9": {
+    "id": "ramDiagnostic",
+    "label": "Desativar diagnóstico de RAM",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_e2366b557ff26f434689": {
+    "id": "ramErrorDiag",
+    "label": "Desativar erro de RAM no boot",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_2c95d0c1c8a8e2655cde": {
+    "id": "prefetcher",
+    "label": "Desativar Prefetcher",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_0074358d903bc3f90bd4": {
+    "id": "kernelPaging",
+    "label": "Desativar Kernel Paging",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_1bca4ce6d066848384e8": {
+    "id": "clearPagefile",
+    "label": "Limpar pagefile no desligamento",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_c4a56238ef06241f13f5": {
+    "id": "nagles",
+    "label": "Desativar Nagle / throttling de rede",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_fa2e298d378a279b612a": {
+    "id": "displayPowerSaving",
+    "label": "Desativar economia gráfica",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_5d8287ab6f752d9ff69c": {
+    "id": "energyLogging",
+    "label": "Desativar Energy Logging",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_752e34e17bbd149aef69": {
+    "id": "memoryLogging",
+    "label": "Desativar Memory Logging",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_6ee2f9239d34967997f0": {
+    "id": "nvidiaLogging",
+    "label": "Desativar logs da NVIDIA",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_f27ac721ea6699dcf197": {
+    "id": "nvidiaUpdate",
+    "label": "Desativar atualização NVIDIA",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_0fbd3dab2135215ca978": {
+    "id": "firefoxUpdates",
+    "label": "Desativar update do Firefox",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_68ca85684c25c9f6e679": {
+    "id": "bootOptimize",
+    "label": "Desativar Boot Optimize",
+    "kind": "disable"
+  },
+  "maxify-premium://mx_3f322001bea521b7f2e9": {
+    "id": "csrssPriority",
+    "label": "Ajustar prioridade do csrss",
+    "kind": "disable"
+  }
+}

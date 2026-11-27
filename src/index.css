@@ -1,0 +1,401 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-canvas: #faf7ff;
+  --bg-sidebar: #f3ecff;
+  --bg-surface: #ffffff;
+  --bg-elevated: #efe6ff;
+  --bg-inset: #f7f2ff;
+  --border-subtle: #dfd2f8;
+  --border-strong: #b794f4;
+  --text-primary: #190a2e;
+  --text-secondary: #4e3b6d;
+  --text-muted: #766296;
+  --accent-primary: #7c3aed;
+  --accent-soft: #9333ea;
+  --accent-magenta: #db2777;
+  --action-bg: #7c3aed;
+  --action-hover: #6d28d9;
+  --action-fg: #ffffff;
+  --switch-track-off: #dfd2f8;
+  --switch-track-on: #7c3aed;
+  --switch-border-off: #c8b2f2;
+  --switch-border-on: #6d28d9;
+  --switch-thumb-off: #ffffff;
+  --switch-thumb-on: #ffffff;
+  --status-ok: #15803d;
+  --status-warn: #b45309;
+  --status-err: #be123c;
+  --svg-stroke: #3b1578;
+  --svg-stroke-soft: #9b82c4;
+  --svg-fill: #efe6ff;
+  --svg-fill-deep: #e2d4fa;
+  --svg-accent: #7c3aed;
+  color-scheme: light;
+}
+
+.dark {
+  --bg-canvas: #090512;
+  --bg-sidebar: #0d071a;
+  --bg-surface: #140b24;
+  --bg-elevated: #1d1134;
+  --bg-inset: #0f081c;
+  --border-subtle: #2c1a4c;
+  --border-strong: #5c31a6;
+  --text-primary: #ffffff;
+  --text-secondary: #bcaad9;
+  --text-muted: #8470a8;
+  --accent-primary: #9333ea;
+  --accent-soft: #c084fc;
+  --accent-magenta: #f42b92;
+  --action-bg: #8b2cf5;
+  --action-hover: #9d4edd;
+  --action-fg: #ffffff;
+  --switch-track-off: #22143a;
+  --switch-track-on: #7c2ae8;
+  --switch-border-off: #392361;
+  --switch-border-on: #c084fc;
+  --switch-thumb-off: #927cb8;
+  --switch-thumb-on: #ffffff;
+  --status-ok: #4ade80;
+  --status-warn: #fbbf24;
+  --status-err: #fb7185;
+  --svg-stroke: #d8b4fe;
+  --svg-stroke-soft: #6c4d9c;
+  --svg-fill: #1b0f30;
+  --svg-fill-deep: #110820;
+  --svg-accent: #a855f7;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background-color: var(--bg-canvas);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Deep Royal Purple SPK architectural surface tokens */
+.sapekas-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.sapekas-inset {
+  background-color: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+}
+
+.sapekas-btn-primary {
+  background-color: var(--action-bg);
+  color: var(--action-fg);
+  transition: background-color 160ms ease, transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease, opacity 160ms ease;
+}
+
+.sapekas-btn-primary:hover:not(:disabled) {
+  background-color: var(--action-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -8px rgba(139, 44, 245, 0.65);
+}
+
+.sapekas-btn-primary:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+.sapekas-btn-ghost {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease, transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sapekas-btn-ghost:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  background-color: var(--bg-elevated);
+  transform: translateY(-1px);
+}
+
+.sapekas-btn-ghost:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+.sapekas-card-interactive {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease, box-shadow 220ms ease;
+}
+
+.sapekas-card-interactive:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: 0 14px 32px -14px rgba(139, 44, 245, 0.36);
+}
+
+.sapekas-card-interactive:active {
+  transform: translateY(-1px) scale(0.99);
+}
+
+/* Royal obsidian-violet showcase headers with subtle chevron motif */
+.sapekas-banner {
+  position: relative;
+  overflow: hidden;
+  background-color: #10071e;
+  border: 1px solid #341c5c;
+  color: #ffffff;
+}
+
+.sapekas-banner-grid {
+  background-image:
+    radial-gradient(circle at 82% 50%, rgba(139, 44, 245, 0.28), transparent 52%),
+    radial-gradient(circle at 18% 0%, rgba(244, 43, 146, 0.1), transparent 44%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='36' viewBox='0 0 64 36'%3E%3Cpath d='M0 24 L16 12 L32 24 L48 12 L64 24' fill='none' stroke='%23a855f7' stroke-opacity='0.09' stroke-width='1.2'/%3E%3C/svg%3E");
+  background-size: 100% 100%, 100% 100%, 64px 36px;
+}
+
+/* Feathered radial edge so mascot artwork floats seamlessly without a dark square frame */
+.sapekas-mascot-blend {
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 50%, transparent 76%);
+  mask-image: radial-gradient(circle at 50% 50%, #000 50%, transparent 76%);
+}
+
+/* Subtle grid backdrop for SVG device showcases */
+.sapekas-device-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--border-subtle) 60%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--border-subtle) 60%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Animated monochrome SVG illustrations (inspired by lamion-motion) */
+@keyframes sapekasSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes sapekasArmSweep {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(11deg); }
+}
+
+@keyframes sapekasFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes sapekasDashFlow {
+  from { stroke-dashoffset: 24; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes sapekasScanBeam {
+  0% { transform: translateY(-10%); opacity: 0; }
+  15% { opacity: 0.75; }
+  85% { opacity: 0.75; }
+  100% { transform: translateY(110%); opacity: 0; }
+}
+
+@keyframes sapekasClickPulse {
+  0%, 72%, 100% { opacity: 0.12; }
+  80%, 88% { opacity: 0.65; }
+}
+
+@keyframes sapekasRipple {
+  0%, 72% { transform: scale(0.75); opacity: 0; }
+  78% { opacity: 0.65; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+
+@keyframes sapekasKeyLit {
+  0%, 100% { fill-opacity: 0.14; }
+  50% { fill-opacity: 0.62; }
+}
+
+@keyframes sapekasEqBar {
+  0%, 100% { transform: scaleY(0.32); }
+  50% { transform: scaleY(1); }
+}
+
+@keyframes sapekasViewEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.992);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sapekasCardIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sapekasGlowPulse {
+  0%, 100% {
+    opacity: 0.62;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes sapekasBannerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateX(220%) skewX(-18deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+.anim-platter-idle {
+  transform-origin: 120px 104px;
+  animation: sapekasSpin 22s linear infinite;
+}
+
+.anim-platter-active {
+  transform-origin: 120px 104px;
+  animation: sapekasSpin 2.2s linear infinite;
+}
+
+.anim-arm-idle {
+  transform-origin: 173px 152px;
+  animation: sapekasArmSweep 6.4s ease-in-out infinite;
+}
+
+.anim-arm-active {
+  transform-origin: 173px 152px;
+  animation: sapekasArmSweep 1.15s ease-in-out infinite;
+}
+
+.anim-float-slow {
+  animation: sapekasFloat 4.6s ease-in-out infinite;
+}
+
+.anim-float-alt {
+  animation: sapekasFloat 5.2s ease-in-out 0.9s infinite;
+}
+
+.anim-dash {
+  stroke-dasharray: 4 4;
+  animation: sapekasDashFlow 2.6s linear infinite;
+}
+
+.anim-scan-beam {
+  animation: sapekasScanBeam 1.9s ease-in-out infinite;
+}
+
+.anim-click-pulse {
+  animation: sapekasClickPulse 3.2s ease-in-out infinite;
+}
+
+.anim-click-ripple {
+  transform-origin: 96px 68px;
+  animation: sapekasRipple 3.2s ease-out infinite;
+}
+
+.anim-key-1 { animation: sapekasKeyLit 2.6s ease-in-out 0s infinite; }
+.anim-key-2 { animation: sapekasKeyLit 2.6s ease-in-out 0.45s infinite; }
+.anim-key-3 { animation: sapekasKeyLit 2.6s ease-in-out 0.9s infinite; }
+.anim-key-4 { animation: sapekasKeyLit 2.6s ease-in-out 1.35s infinite; }
+
+.anim-eq {
+  transform-origin: bottom;
+  animation: sapekasEqBar 1.4s ease-in-out infinite;
+}
+
+.anim-view-enter {
+  animation: sapekasViewEnter 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.anim-stagger-1 {
+  animation: sapekasCardIn 320ms cubic-bezier(0.16, 1, 0.3, 1) 40ms both;
+}
+
+.anim-stagger-2 {
+  animation: sapekasCardIn 320ms cubic-bezier(0.16, 1, 0.3, 1) 90ms both;
+}
+
+.anim-stagger-3 {
+  animation: sapekasCardIn 320ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both;
+}
+
+.anim-stagger-4 {
+  animation: sapekasCardIn 320ms cubic-bezier(0.16, 1, 0.3, 1) 190ms both;
+}
+
+.anim-glow-pulse {
+  animation: sapekasGlowPulse 4.6s ease-in-out infinite;
+}
+
+.anim-banner-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 38%;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(192, 132, 252, 0.14), transparent);
+  animation: sapekasBannerSweep 7.5s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
